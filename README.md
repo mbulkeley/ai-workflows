@@ -17,10 +17,6 @@ A skill for Claude that sets a working agreement and coding standards for AI-ass
 
 The core file stays short. Topic-specific guidance (external APIs, Python and API design, auth, React, AWS, Docker and deployment) lives in reference files that are read only when a task needs them.
 
-### Work in progress
-
-The other folders (`overview`, `shared-patterns`, `templates`, `tools`) are being filled in over time.
-
 ## Using the skill
 
 - **Claude Code:** copy the `skills/ai-assisted-dev-standards` folder into your skills directory, for example `~/.claude/skills/` for personal use or `.claude/skills/` inside a project.
